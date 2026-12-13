@@ -1,0 +1,14 @@
+ppi.py file template:
+python ppi.py gene_set_file.txt interaction_network_file | tee "logs/ppi.py_$(date +%Y-%m-%d_%H-%M-%S).txt"
+
+ppi.py file example:
+python ppi.py data/disease_gene_list.txt data/interaction_network_filtered.txt 2>&1 | tee "logs/ppi.py_$(date +%Y-%m-%d_%H-%M-%S).txt"
+
+gsea.py file template:
+python gsea.py expression_matrix.txt one_hot_encoding.txt gene_sets_file.gmt 2>&1 | tee "logs/gsea.py_$(date +%Y-%m-%d_%H-%M-%S).txt"
+
+gsea.py file example:
+python gsea.py data/GSE25628_filtered_expression.txt data/GSE25628_samples.txt data/c2.cp.kegg.v6.2.symbols.filtered.gmt 2>&1 | tee "logs/gsea.py_$(date +%Y-%m-%d_%H-%M-%S).txt"
+
+test.py file:
+python test.py 2>&1 | tee "logs/test.py_run_$(date +%Y-%m-%d_%H-%M-%S).txt"
