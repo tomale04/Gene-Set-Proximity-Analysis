@@ -1,0 +1,5 @@
+Gene Set Proximity Analysis (GSPA) is an extension of Gene Set Enrichment Analysis (GSEA) in which the gene sets are expanded to include additional similar genes based on a protein-protein interaction (PPI) network [1]. The basic idea is to use the structure of the PPI graph to compute embeddings of the proteins (nodes) in some Euclidean space, then use those embeddings to determine which additional genes should be included. Then we run GSEA 
+
+The file `ppi.py` implements the gene set expansion using `node2vec`, and `gsea.py` implements the standard GSEA algorithm with constant step sizes. Instructions and examples for running the code can be found in `execute.txt`
+
+[1] Henry Cousins, Taryn Hall, Yinglong Guo, Luke Tso, Kathy T H Tzeng, Le Cong, Russ B Altman, Gene set proximity analysis: expanding gene set enrichment analysis through learned geometric embeddings, with drug-repurposing applications in COVID-19, Bioinformatics, Volume 39, Issue 1, January 2023, btac735, https://doi.org/10.1093/bioinformatics/btac735
